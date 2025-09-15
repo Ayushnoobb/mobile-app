@@ -1,0 +1,98 @@
+name: calalpha
+description: "Calculate Alpha"
+publish_to: "none"
+
+version: 1.0.0+6
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.4.0
+  auto_route: ^10.0.0
+  flutter_bloc: ^9.0.0
+  injectable: ^2.3.2
+  get_it: ^8.0.3
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.9
+  hive: ^2.2.3
+  flutter_screenutil: ^5.9.3
+  google_fonts: ^6.1.0
+  bloc: ^9.0.0
+  intl: ^0.20.2
+  loading_indicator: ^3.1.1
+  image_picker: ^1.1.2
+  fluttertoast: ^8.2.12
+  smooth_page_indicator: ^1.2.1
+  package_info_plus: ^8.3.0
+  dotted_border: ^2.1.0
+  syncfusion_flutter_gauges: ^29.1.33
+  carousel_slider: ^5.0.0
+  pinput: ^5.0.1
+  syncfusion_flutter_charts: ^29.1.33
+  socket_io_client: ^3.1.1
+  debounce_throttle: ^2.0.0
+  webview_flutter: ^4.10.0
+  sign_in_with_apple: ^7.0.1
+  google_sign_in: ^6.3.0
+  firebase_messaging: ^15.2.5
+  firebase_core: ^3.13.0
+  flutter_local_notifications: ^19.0.0
+  #
+  flutter_stripe: ^11.5.0
+  http: ^1.4.0
+  url_launcher: ^6.3.1
+  in_app_review: ^2.0.10
+
+  flutter_secure_storage: ^4.2.1
+  firebase_crashlytics: ^4.3.6
+
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  auto_route_generator: ^10.0.1
+  injectable_generator: ^2.4.1
+  very_good_analysis: ^7.0.0
+  flutter_launcher_icons: ^0.14.3
+  mocktail: ^1.0.3
+  analyzer: ^7.3.0
+
+  build_runner: ^2.3.3
+  freezed: ^2.4.5
+  json_serializable: ^6.7.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo/logo.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/logo/logo.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/logo/logo.png"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/logo/logo.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/logo/logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/logo/
+    - assets/icons/
