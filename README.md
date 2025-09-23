@@ -13,14 +13,14 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://gitlab.com/assabet/mobile-app.git
+git remote add origin https://gitlab.com/ayushnoobb/mobile-app.git
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
--   [ ] [Set up project integrations](https://gitlab.com/assabet/mobile-app/-/settings/integrations)
+-   [ ] [Set up project integrations](https://gitlab.com/ayushnoobb/mobile-app/-/settings/integrations)
 
 ## Collaborate with your team
 
